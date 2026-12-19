@@ -1,3 +1,4 @@
+// Modified 2026-12-19 by Octacorp-droid: updated for Ghidra 12.2 (removed stale @Override on getCustomEditorComponent).
 package esp32_loader;
 
 import docking.widgets.combobox.GComboBox;
@@ -50,7 +51,7 @@ public class PartitionOption extends Option implements ItemListener {
         return defaultSelection;
     }
 
-    @Override
+    
     public Component getCustomEditorComponent() {
         return this.cb;
     }
