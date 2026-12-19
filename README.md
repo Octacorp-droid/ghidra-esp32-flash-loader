@@ -1,3 +1,5 @@
+Ghidra 12.2 build. Fixed compile errors for Ghidra 12.2 (removed the Writeable interface and a stale @Override). Known limitation: the partition dropdown may not show in import options, and the loader defaults to the "factory" app partition. Download the zip from the Releases page and install via File → Install Extensions → +. To build yourself, set GHIDRA_INSTALL_DIR to your Ghidra folder and run gradle. Original work by Ebiroll and contributors. Provided as is, with no warranty.
+
 # ESP32 Flash Image Loader for Ghidra
 
 This extension allows you to import ESP32 flash images into Ghidra.
